@@ -1,1 +1,3 @@
-# TDS-2026-Sep-GA6-Q2-1797466598
+# GA6 Q2 Solution
+
+Extraction script and reproducible instructions.
